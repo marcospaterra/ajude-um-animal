@@ -1,0 +1,7 @@
+{
+  "name": "Amigos de Patas - Plataforma de Doação Animal",
+  "description": "Uma plataforma completa para conectar doadores a ONGs e protetores de animais, facilitando doações seguras via PIX, cartão e boleto com total transparência.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
